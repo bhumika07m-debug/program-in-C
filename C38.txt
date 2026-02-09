@@ -1,0 +1,11 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    char path[] = "notepad C:\\Users\\Public\\userinfo.txt";
+
+    system(path);   // opens the text file directly
+
+    return 0;
+}
